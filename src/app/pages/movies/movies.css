@@ -1,0 +1,28 @@
+.page {
+    padding: 40px;
+    text-align: center;
+}
+.movie{
+
+    border:1px solid #ddd;
+
+    margin:20px;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+.container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+    justify-content:center;
+
+    padding:40px;
+
+}
